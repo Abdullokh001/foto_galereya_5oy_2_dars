@@ -1,0 +1,22 @@
+[
+    {
+        "id": "4454b28a-da64-452b-8f78-a5dd329f422b",
+        "name": "Landshaft",
+        "description": "Tog'lar, daryolar, o'rmonlar, sahrolar"
+    },
+    {
+        "id": "29363159-ad25-427f-a8cc-6c2b2edc6aeb",
+        "name": "O'simliklar va Gul",
+        "description": "Gullar, daraxtlar, o'simliklar"
+    },
+    {
+        "id": "25e3bacc-2990-4421-93d7-d97c498bc72d",
+        "name": "Hayvonlar",
+        "description": "Yovvoyi va uy hayvonlari"
+    },
+    {
+        "id": "e756ef11-0476-44ca-8220-b56cb6821fb3",
+        "name": "Osmon",
+        "description": "Quyosh chiqishi, botishi, bulutlar"
+    }
+]

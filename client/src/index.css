@@ -1,0 +1,34 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: #f7fafc;
+	color: #2d3748;
+	line-height: 1.6;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+.loading {
+	text-align: center;
+	padding: 100px 20px;
+	font-size: 1.2rem;
+	color: #718096;
+}
+
+.error {
+	text-align: center;
+	padding: 100px 20px;
+	color: #e53e3e;
+}
+
+.error i {
+	font-size: 3rem;
+	margin-bottom: 20px;
+}

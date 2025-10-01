@@ -1,0 +1,32 @@
+[
+    {
+        "id": "567cbe47-8968-4582-a93f-eb6823c9a453",
+        "title": "sher fitnes",
+        "categoryId": "e756ef11-0476-44ca-8220-b56cb6821fb3",
+        "filename": "image_1759353882155.jpg",
+        "originalName": "photo_2025-09-09_17-56-44.jpg",
+        "size": 159521,
+        "uploadDate": "2025-10-01T21:24:42.167Z",
+        "imageUrl": "http://localhost:4001/images/image_1759353882155.jpg"
+    },
+    {
+        "id": "7eb2e0e9-34d2-4cb6-ae14-c5a840627f11",
+        "title": "Belissimo fitnes",
+        "categoryId": "29363159-ad25-427f-a8cc-6c2b2edc6aeb",
+        "filename": "image_1759353900488.jpg",
+        "originalName": "photo_2025-09-21_23-30-25.jpg",
+        "size": 153424,
+        "uploadDate": "2025-10-01T21:25:00.498Z",
+        "imageUrl": "http://localhost:4001/images/image_1759353900488.jpg"
+    },
+    {
+        "id": "8c8f6ca7-cab7-486f-8fee-b7261a967af1",
+        "title": "Medvet fit",
+        "categoryId": "25e3bacc-2990-4421-93d7-d97c498bc72d",
+        "filename": "image_1759353919123.jpg",
+        "originalName": "photo_2025-09-14_10-25-50.jpg",
+        "size": 605093,
+        "uploadDate": "2025-10-01T21:25:19.139Z",
+        "imageUrl": "http://localhost:4001/images/image_1759353919123.jpg"
+    }
+]
